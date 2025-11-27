@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #003b27;
+    --foreground: 200 15% 15%;
+    --primary: 147 60% 42%;
+    --secondary: 147 50% 55%;
+    --border: 0 0% 88%;
+
+    --color-eco-primary: #003b27;
+    --color-eco-black: #000000;
+    --color-eco-white: #ffffff;
+    --color-eco-blue: #1976d2;
+    --color-eco-green: #22c55e;
+    --color-eco-red: #f50206;
+    --color-eco-yellow: #ffc72c;
+  }
+
+  html,
+  body {
+    min-height: 100%;
+  }
+
+  body {
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  #app {
+    min-height: 100vh;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
